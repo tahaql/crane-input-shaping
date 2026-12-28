@@ -1,0 +1,55 @@
+{
+  "parameters": {
+    "length": 1.0,
+    "gravity": 9.81,
+    "damping": 0.02,
+    "distance": 1.0,
+    "acceleration": 1.0,
+    "accel_time": 0.4
+  },
+  "metrics": {
+    "none": {
+      "command_duration_s": 2.9,
+      "residual_envelope_deg": 8.749858578174667,
+      "peak_sway_deg": 8.471483003676779,
+      "reduction_percent": 0.0,
+      "weights": [
+        1.0
+      ],
+      "delays_s": [
+        0.0
+      ]
+    },
+    "zv": {
+      "command_duration_s": 3.9032340072254628,
+      "residual_envelope_deg": 0.0025175120540337492,
+      "peak_sway_deg": 3.4237204798997003,
+      "reduction_percent": 99.97122796864039,
+      "weights": [
+        0.5157059370297928,
+        0.48429406297020716
+      ],
+      "delays_s": [
+        0.0,
+        1.0032340072254629
+      ]
+    },
+    "zvd": {
+      "command_duration_s": 4.906468014450926,
+      "residual_envelope_deg": 0.00018260879962481304,
+      "peak_sway_deg": 1.7656134011860927,
+      "reduction_percent": 99.99791300855901,
+      "weights": [
+        0.2659526134877767,
+        0.4995066470840324,
+        0.234540739428191
+      ],
+      "delays_s": [
+        0.0,
+        1.0032340072254629,
+        2.0064680144509257
+      ]
+    }
+  },
+  "metric_definition": "Linear-mode envelope estimated from nonlinear state at each command completion."
+}

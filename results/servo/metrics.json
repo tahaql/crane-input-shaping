@@ -1,0 +1,20 @@
+{
+  "none": {
+    "command_duration_s": 2.9,
+    "position_error_at_command_end_m": -0.008437095045848109,
+    "sway_at_command_end_deg": -1.545055650773385,
+    "peak_sway_deg": 9.512385033452723
+  },
+  "zv": {
+    "command_duration_s": 3.9032340072254628,
+    "position_error_at_command_end_m": -0.0037523737296905058,
+    "sway_at_command_end_deg": -0.4132776256420062,
+    "peak_sway_deg": 3.8569688779599316
+  },
+  "zvd": {
+    "command_duration_s": 4.906468014450926,
+    "position_error_at_command_end_m": -0.0016420657366902347,
+    "sway_at_command_end_deg": -0.19955963704066768,
+    "peak_sway_deg": 1.9889990345419426
+  }
+}
